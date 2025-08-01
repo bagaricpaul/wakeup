@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - TextBoxPanel
+  - TextBoxText
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Obsticle
+  - Water
+  - UI
+  - Player
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Above
+    uniqueID: 297768929
+    locked: 0
+  - name: UI
+    uniqueID: 1537317381
+    locked: 0
+  - name: TextBox
+    uniqueID: 1621539229
+    locked: 0
+  - name: Trees in forest
+    uniqueID: 1343847401
+    locked: 0
+  - name: 
+    uniqueID: 4222502609
+    locked: 0
+  m_RenderingLayers:
+  - Default

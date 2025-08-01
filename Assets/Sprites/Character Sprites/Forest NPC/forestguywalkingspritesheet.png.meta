@@ -1,0 +1,477 @@
+fileFormatVersion: 2
+guid: 03cc27058aa6f4442a2b32ff540567c7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5234193874550946175
+    second: forestguywalkingspritesheet_0
+  - first:
+      213: 313215778366361510
+    second: forestguywalkingspritesheet_1
+  - first:
+      213: -995386345506417438
+    second: forestguywalkingspritesheet_2
+  - first:
+      213: -1652199421612925871
+    second: forestguywalkingspritesheet_3
+  - first:
+      213: -5785508214248233636
+    second: forestguywalkingspritesheet_4
+  - first:
+      213: 2509935856109741452
+    second: forestguywalkingspritesheet_5
+  - first:
+      213: -6233894950773139390
+    second: forestguywalkingspritesheet_6
+  - first:
+      213: -4197003091865588740
+    second: forestguywalkingspritesheet_7
+  - first:
+      213: -856849063132789761
+    second: forestguywalkingspritesheet_8
+  - first:
+      213: -1045524358570169597
+    second: forestguywalkingspritesheet_9
+  - first:
+      213: 1211407880592522095
+    second: forestguywalkingspritesheet_10
+  - first:
+      213: 8589320169349447284
+    second: forestguywalkingspritesheet_11
+  - first:
+      213: -4069131593619453647
+    second: forestguywalkingspritesheet_12
+  - first:
+      213: 5597156817874741109
+    second: forestguywalkingspritesheet_13
+  - first:
+      213: 2259519090075577452
+    second: forestguywalkingspritesheet_14
+  - first:
+      213: -5371758631387757435
+    second: forestguywalkingspritesheet_15
+  - first:
+      213: 6671059180758887581
+    second: forestguywalkingspritesheet_16
+  - first:
+      213: 8830275257709830404
+    second: forestguywalkingspritesheet_17
+  - first:
+      213: -1900611385095257894
+    second: forestguywalkingspritesheet_18
+  - first:
+      213: 1932278137066931483
+    second: forestguywalkingspritesheet_19
+  - first:
+      213: 6402531069366989134
+    second: forestguywalkingspritesheet_20
+  - first:
+      213: -360238010072474293
+    second: forestguywalkingspritesheet_21
+  - first:
+      213: -2680018655244474302
+    second: forestguywalkingspritesheet_22
+  - first:
+      213: 7486775334082521383
+    second: forestguywalkingspritesheet_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: forestguywalkingspritesheet_0
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 1719
+        width: 226
+        height: 612
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1868ddd27686c57b0800000000000000
+      internalID: -5234193874550946175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forestguywalkingspritesheet_5
+      rect:
+        serializedVersion: 2
+        x: 1079
+        y: 1708
+        width: 225
+        height: 618
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c85ef68ec5515d220800000000000000
+      internalID: 2509935856109741452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forestguywalkingspritesheet_6
+      rect:
+        serializedVersion: 2
+        x: 1879
+        y: 1708
+        width: 225
+        height: 616
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 248d0142291cc79a0800000000000000
+      internalID: -6233894950773139390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forestguywalkingspritesheet_7
+      rect:
+        serializedVersion: 2
+        x: 2699
+        y: 1719
+        width: 232
+        height: 603
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfba224bcef31c5c0800000000000000
+      internalID: -4197003091865588740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forestguywalkingspritesheet_12
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 919
+        width: 212
+        height: 620
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1394ef1ff5a8787c0800000000000000
+      internalID: -4069131593619453647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forestguywalkingspritesheet_13
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 919
+        width: 222
+        height: 603
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 577649988781dad40800000000000000
+      internalID: 5597156817874741109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forestguywalkingspritesheet_14
+      rect:
+        serializedVersion: 2
+        x: 1869
+        y: 919
+        width: 232
+        height: 607
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6c2b2714ac6b5f10800000000000000
+      internalID: 2259519090075577452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forestguywalkingspritesheet_15
+      rect:
+        serializedVersion: 2
+        x: 2690
+        y: 919
+        width: 212
+        height: 612
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5848efc4cfda375b0800000000000000
+      internalID: -5371758631387757435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forestguywalkingspritesheet_19
+      rect:
+        serializedVersion: 2
+        x: 1865
+        y: 119
+        width: 226
+        height: 615
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b15c02f5ab4d0da10800000000000000
+      internalID: 1932278137066931483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forestguywalkingspritesheet_21
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 119
+        width: 222
+        height: 607
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4d590f307d200bf0800000000000000
+      internalID: -360238010072474293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forestguywalkingspritesheet_22
+      rect:
+        serializedVersion: 2
+        x: 1063
+        y: 117
+        width: 228
+        height: 604
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 248abbe7b39aecad0800000000000000
+      internalID: -2680018655244474302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forestguywalkingspritesheet_23
+      rect:
+        serializedVersion: 2
+        x: 2665
+        y: 117
+        width: 226
+        height: 604
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 729252def7e56e760800000000000000
+      internalID: 7486775334082521383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: b08b993b8743c7446aee4e81d040bd75
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      forestguywalkingspritesheet_0: -5234193874550946175
+      forestguywalkingspritesheet_1: 313215778366361510
+      forestguywalkingspritesheet_10: 1211407880592522095
+      forestguywalkingspritesheet_11: 8589320169349447284
+      forestguywalkingspritesheet_12: -4069131593619453647
+      forestguywalkingspritesheet_13: 5597156817874741109
+      forestguywalkingspritesheet_14: 2259519090075577452
+      forestguywalkingspritesheet_15: -5371758631387757435
+      forestguywalkingspritesheet_16: 6671059180758887581
+      forestguywalkingspritesheet_17: 8830275257709830404
+      forestguywalkingspritesheet_18: -1900611385095257894
+      forestguywalkingspritesheet_19: 1932278137066931483
+      forestguywalkingspritesheet_2: -995386345506417438
+      forestguywalkingspritesheet_20: 6402531069366989134
+      forestguywalkingspritesheet_21: -360238010072474293
+      forestguywalkingspritesheet_22: -2680018655244474302
+      forestguywalkingspritesheet_23: 7486775334082521383
+      forestguywalkingspritesheet_3: -1652199421612925871
+      forestguywalkingspritesheet_4: -5785508214248233636
+      forestguywalkingspritesheet_5: 2509935856109741452
+      forestguywalkingspritesheet_6: -6233894950773139390
+      forestguywalkingspritesheet_7: -4197003091865588740
+      forestguywalkingspritesheet_8: -856849063132789761
+      forestguywalkingspritesheet_9: -1045524358570169597
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

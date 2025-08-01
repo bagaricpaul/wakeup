@@ -1,0 +1,442 @@
+fileFormatVersion: 2
+guid: d1bec6dad5d4b014c8fee43465c0bcff
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2311668924836362882
+    second: jester2-Sheet_0
+  - first:
+      213: -2271119302713879625
+    second: jester2-Sheet_1
+  - first:
+      213: 7088328185430549178
+    second: jester2-Sheet_2
+  - first:
+      213: 7773798559527743978
+    second: jester2-Sheet_3
+  - first:
+      213: -4487075673045252297
+    second: jester2-Sheet_4
+  - first:
+      213: 8642874923998980344
+    second: jester2-Sheet_5
+  - first:
+      213: 7342331570401041213
+    second: jester2-Sheet_6
+  - first:
+      213: -1756717137505068782
+    second: jester2-Sheet_7
+  - first:
+      213: 8128309558411329292
+    second: jester2-Sheet_8
+  - first:
+      213: 2008666693713627374
+    second: jester2-Sheet_9
+  - first:
+      213: 5364069176148862722
+    second: jester2-Sheet_10
+  - first:
+      213: -4687385123123645364
+    second: jester2-Sheet_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: jester2-Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 1639
+        width: 392
+        height: 732
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28a3e2fa3a2b41020800000000000000
+      internalID: 2311668924836362882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jester2-Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 1619
+        width: 352
+        height: 742
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b3d43fe60d5b70e0800000000000000
+      internalID: -2271119302713879625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jester2-Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 1829
+        y: 1619
+        width: 352
+        height: 742
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab22af7ddecce5260800000000000000
+      internalID: 7088328185430549178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jester2-Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 2679
+        y: 1639
+        width: 272
+        height: 702
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae138104a9412eb60800000000000000
+      internalID: 7773798559527743978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jester2-Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 839
+        width: 302
+        height: 692
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73747dbe274bab1c0800000000000000
+      internalID: -4487075673045252297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jester2-Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 839
+        width: 302
+        height: 692
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f8271393f8a1f770800000000000000
+      internalID: 8642874923998980344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jester2-Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 1849
+        y: 839
+        width: 272
+        height: 702
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3bd3e479a335e560800000000000000
+      internalID: 7342331570401041213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jester2-Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 2629
+        y: 839
+        width: 302
+        height: 692
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2195b282213ee97e0800000000000000
+      internalID: -1756717137505068782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jester2-Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 39
+        width: 302
+        height: 692
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0ff48d4a7e8dc070800000000000000
+      internalID: 8128309558411329292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jester2-Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1009
+        y: 39
+        width: 392
+        height: 732
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee885fe27b730eb10800000000000000
+      internalID: 2008666693713627374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jester2-Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 1819
+        y: 19
+        width: 372
+        height: 742
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 207a9f2ee70017a40800000000000000
+      internalID: 5364069176148862722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jester2-Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 2619
+        y: 19
+        width: 372
+        height: 742
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c44b3cab01013feb0800000000000000
+      internalID: -4687385123123645364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      jester2-Sheet_0: 2311668924836362882
+      jester2-Sheet_1: -2271119302713879625
+      jester2-Sheet_10: 5364069176148862722
+      jester2-Sheet_11: -4687385123123645364
+      jester2-Sheet_2: 7088328185430549178
+      jester2-Sheet_3: 7773798559527743978
+      jester2-Sheet_4: -4487075673045252297
+      jester2-Sheet_5: 8642874923998980344
+      jester2-Sheet_6: 7342331570401041213
+      jester2-Sheet_7: -1756717137505068782
+      jester2-Sheet_8: 8128309558411329292
+      jester2-Sheet_9: 2008666693713627374
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

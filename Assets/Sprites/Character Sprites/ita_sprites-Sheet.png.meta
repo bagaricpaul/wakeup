@@ -1,0 +1,494 @@
+fileFormatVersion: 2
+guid: 7f81e80150e8dc047882ea5e2b785240
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6585268352526195131
+    second: ita_sprites-Sheet_0
+  - first:
+      213: 7890664476598567343
+    second: ita_sprites-Sheet_1
+  - first:
+      213: 2152264219660252100
+    second: ita_sprites-Sheet_2
+  - first:
+      213: 792462380675353587
+    second: ita_sprites-Sheet_3
+  - first:
+      213: -9172083500316986746
+    second: ita_sprites-Sheet_4
+  - first:
+      213: -6115815945274714834
+    second: ita_sprites-Sheet_5
+  - first:
+      213: -690664466012062272
+    second: ita_sprites-Sheet_6
+  - first:
+      213: 3113875900607636224
+    second: ita_sprites-Sheet_7
+  - first:
+      213: -7703692831863645954
+    second: ita_sprites-Sheet_8
+  - first:
+      213: 1669399758264834418
+    second: ita_sprites-Sheet_9
+  - first:
+      213: 6326730266483898617
+    second: ita_sprites-Sheet_10
+  - first:
+      213: -5438829858601206738
+    second: ita_sprites-Sheet_11
+  - first:
+      213: -9094334085172838370
+    second: ita_sprites-Sheet_12
+  - first:
+      213: 7898351860702213792
+    second: ita_sprites-Sheet_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ita_sprites-Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 2509
+        width: 414
+        height: 573
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb912f62da2936b50800000000000000
+      internalID: 6585268352526195131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ita_sprites-Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 2488
+        width: 414
+        height: 583
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa18371f885418d60800000000000000
+      internalID: 7890664476598567343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ita_sprites-Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 1798
+        y: 2488
+        width: 414
+        height: 583
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c3f1a397e06edd10800000000000000
+      internalID: 2152264219660252100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ita_sprites-Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 2648
+        y: 2509
+        width: 354
+        height: 562
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fbc30a26546ffa00800000000000000
+      internalID: 792462380675353587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ita_sprites-Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 1709
+        width: 354
+        height: 573
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6827269f6a636b080800000000000000
+      internalID: -9172083500316986746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ita_sprites-Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 1048
+        y: 1709
+        width: 354
+        height: 562
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e251b3efcc1402ba0800000000000000
+      internalID: -6115815945274714834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ita_sprites-Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 1848
+        y: 1709
+        width: 354
+        height: 573
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cdbd54d3544a66f0800000000000000
+      internalID: -690664466012062272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ita_sprites-Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 2598
+        y: 1688
+        width: 414
+        height: 583
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0032e5232a5b63b20800000000000000
+      internalID: 3113875900607636224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ita_sprites-Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 909
+        width: 414
+        height: 573
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef85b027f2cf61590800000000000000
+      internalID: -7703692831863645954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ita_sprites-Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 888
+        width: 414
+        height: 583
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2799f7b3c36ea2710800000000000000
+      internalID: 1669399758264834418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ita_sprites-Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 1809
+        y: 909
+        width: 353
+        height: 562
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f83c7b28af0dc750800000000000000
+      internalID: 6326730266483898617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ita_sprites-Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 2609
+        y: 909
+        width: 353
+        height: 573
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2c794c4f056584b0800000000000000
+      internalID: -5438829858601206738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ita_sprites-Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 109
+        width: 353
+        height: 562
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e10cb88555f6ac180800000000000000
+      internalID: -9094334085172838370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ita_sprites-Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 1009
+        y: 109
+        width: 353
+        height: 573
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a673388b259c9d60800000000000000
+      internalID: 7898351860702213792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e8c37e52c182fe148a58da8cd75d3935
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ita_sprites-Sheet_0: 6585268352526195131
+      ita_sprites-Sheet_1: 7890664476598567343
+      ita_sprites-Sheet_10: 6326730266483898617
+      ita_sprites-Sheet_11: -5438829858601206738
+      ita_sprites-Sheet_12: -9094334085172838370
+      ita_sprites-Sheet_13: 7898351860702213792
+      ita_sprites-Sheet_2: 2152264219660252100
+      ita_sprites-Sheet_3: 792462380675353587
+      ita_sprites-Sheet_4: -9172083500316986746
+      ita_sprites-Sheet_5: -6115815945274714834
+      ita_sprites-Sheet_6: -690664466012062272
+      ita_sprites-Sheet_7: 3113875900607636224
+      ita_sprites-Sheet_8: -7703692831863645954
+      ita_sprites-Sheet_9: 1669399758264834418
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

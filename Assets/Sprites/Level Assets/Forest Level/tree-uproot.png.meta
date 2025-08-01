@@ -1,0 +1,507 @@
+fileFormatVersion: 2
+guid: bc240f91d449d2a4d86efb61962268a3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4915164075866334350
+    second: tree-uproot_0
+  - first:
+      213: -8641691627544762628
+    second: tree-uproot_1
+  - first:
+      213: -1121557263634766579
+    second: tree-uproot_2
+  - first:
+      213: -1275161303174761692
+    second: tree-uproot_3
+  - first:
+      213: 7487667517515007121
+    second: tree-uproot_4
+  - first:
+      213: -2894501357443742766
+    second: tree-uproot_5
+  - first:
+      213: 8477030791705781815
+    second: tree-uproot_6
+  - first:
+      213: -7438989064923660741
+    second: tree-uproot_7
+  - first:
+      213: 2337235464203099242
+    second: tree-uproot_8
+  - first:
+      213: -2265636332382239536
+    second: tree-uproot_9
+  - first:
+      213: 4851433501458870335
+    second: tree-uproot_10
+  - first:
+      213: 3832637835965995629
+    second: tree-uproot_11
+  - first:
+      213: 7071744770435115686
+    second: tree-uproot_12
+  - first:
+      213: -4156028685654898405
+    second: tree-uproot_13
+  - first:
+      213: -8523930598184282859
+    second: tree-uproot_14
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: tree-uproot_0
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 289
+        width: 622
+        height: 1602
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27bd93d8054d9cbb0800000000000000
+      internalID: -4915164075866334350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tree-uproot_1
+      rect:
+        serializedVersion: 2
+        x: 1469
+        y: 299
+        width: 622
+        height: 1602
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf62ab9104b821880800000000000000
+      internalID: -8641691627544762628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tree-uproot_2
+      rect:
+        serializedVersion: 2
+        x: 2669
+        y: 299
+        width: 622
+        height: 1622
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d056ac96c9d6f60f0800000000000000
+      internalID: -1121557263634766579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tree-uproot_3
+      rect:
+        serializedVersion: 2
+        x: 3869
+        y: 299
+        width: 622
+        height: 1652
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 423b1f40d87bd4ee0800000000000000
+      internalID: -1275161303174761692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tree-uproot_4
+      rect:
+        serializedVersion: 2
+        x: 5069
+        y: 299
+        width: 622
+        height: 1672
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19486b19fe989e760800000000000000
+      internalID: 7487667517515007121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tree-uproot_5
+      rect:
+        serializedVersion: 2
+        x: 6269
+        y: 299
+        width: 622
+        height: 1682
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d30ea3e95aa4d7d0800000000000000
+      internalID: -2894501357443742766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tree-uproot_6
+      rect:
+        serializedVersion: 2
+        x: 7469
+        y: 299
+        width: 622
+        height: 1682
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 736eba1879674a570800000000000000
+      internalID: 8477030791705781815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tree-uproot_7
+      rect:
+        serializedVersion: 2
+        x: 8669
+        y: 299
+        width: 622
+        height: 1652
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3eb531ebd663c890800000000000000
+      internalID: -7438989064923660741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tree-uproot_8
+      rect:
+        serializedVersion: 2
+        x: 9869
+        y: 299
+        width: 622
+        height: 1662
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6c554085478f6020800000000000000
+      internalID: 2337235464203099242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tree-uproot_9
+      rect:
+        serializedVersion: 2
+        x: 11069
+        y: 299
+        width: 622
+        height: 1672
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d4432272c7de80e0800000000000000
+      internalID: -2265636332382239536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tree-uproot_10
+      rect:
+        serializedVersion: 2
+        x: 12269
+        y: 289
+        width: 622
+        height: 1692
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f30b2e9c011c35340800000000000000
+      internalID: 4851433501458870335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tree-uproot_11
+      rect:
+        serializedVersion: 2
+        x: 13469
+        y: 299
+        width: 622
+        height: 1692
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6a997d3ec3403530800000000000000
+      internalID: 3832637835965995629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tree-uproot_12
+      rect:
+        serializedVersion: 2
+        x: 14669
+        y: 299
+        width: 622
+        height: 1692
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aae208a662e32260800000000000000
+      internalID: 7071744770435115686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tree-uproot_13
+      rect:
+        serializedVersion: 2
+        x: 15869
+        y: 299
+        width: 622
+        height: 1662
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b19c4331ee1d256c0800000000000000
+      internalID: -4156028685654898405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tree-uproot_14
+      rect:
+        serializedVersion: 2
+        x: 17069
+        y: 299
+        width: 622
+        height: 1672
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 515942d584ae4b980800000000000000
+      internalID: -8523930598184282859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      tree-uproot_0: -4915164075866334350
+      tree-uproot_1: -8641691627544762628
+      tree-uproot_10: 4851433501458870335
+      tree-uproot_11: 3832637835965995629
+      tree-uproot_12: 7071744770435115686
+      tree-uproot_13: -4156028685654898405
+      tree-uproot_14: -8523930598184282859
+      tree-uproot_2: -1121557263634766579
+      tree-uproot_3: -1275161303174761692
+      tree-uproot_4: 7487667517515007121
+      tree-uproot_5: -2894501357443742766
+      tree-uproot_6: 8477030791705781815
+      tree-uproot_7: -7438989064923660741
+      tree-uproot_8: 2337235464203099242
+      tree-uproot_9: -2265636332382239536
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

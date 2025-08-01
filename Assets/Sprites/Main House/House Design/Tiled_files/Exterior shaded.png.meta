@@ -1,0 +1,3406 @@
+fileFormatVersion: 2
+guid: e3cf54ff055654069b93edb9adc50a81
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1487983350302409299
+    second: Exterior shaded use_0
+  - first:
+      213: -2470470299608442764
+    second: Exterior shaded use_1
+  - first:
+      213: 4451931306135884964
+    second: Exterior shaded use_2
+  - first:
+      213: 9215641067339065124
+    second: Exterior shaded use_3
+  - first:
+      213: -2994278875845201554
+    second: Exterior shaded use_4
+  - first:
+      213: 2497449352130912629
+    second: Exterior shaded use_5
+  - first:
+      213: 6931611746726227046
+    second: Exterior shaded use_6
+  - first:
+      213: 9009714638742038688
+    second: Exterior shaded use_7
+  - first:
+      213: -4910180312539797922
+    second: Exterior shaded use_8
+  - first:
+      213: -5997315394984018753
+    second: Exterior shaded use_9
+  - first:
+      213: 9181566752026216749
+    second: Exterior shaded use_10
+  - first:
+      213: -6337341292245251396
+    second: Exterior shaded use_11
+  - first:
+      213: 8763659729747371495
+    second: Exterior shaded use_12
+  - first:
+      213: 4277585272639169651
+    second: Exterior shaded use_13
+  - first:
+      213: 5305071994316848018
+    second: Exterior shaded use_14
+  - first:
+      213: 6698246892235765082
+    second: Exterior shaded use_15
+  - first:
+      213: 4927410338921585552
+    second: Exterior shaded use_16
+  - first:
+      213: -2255839223261113910
+    second: Exterior shaded use_17
+  - first:
+      213: -9199981818539272719
+    second: Exterior shaded use_18
+  - first:
+      213: -5670105316078523937
+    second: Exterior shaded use_19
+  - first:
+      213: -7916355866163540620
+    second: Exterior shaded use_20
+  - first:
+      213: -4840231610142749575
+    second: Exterior shaded use_21
+  - first:
+      213: -3770721996878264990
+    second: Exterior shaded use_22
+  - first:
+      213: -5574395155917631074
+    second: Exterior shaded use_23
+  - first:
+      213: -4543472364005980501
+    second: Exterior shaded use_24
+  - first:
+      213: 5909794645547805818
+    second: Exterior shaded use_25
+  - first:
+      213: 880856800710924649
+    second: Exterior shaded use_26
+  - first:
+      213: 7341444075899709355
+    second: Exterior shaded use_27
+  - first:
+      213: 7673594126483074217
+    second: Exterior shaded use_28
+  - first:
+      213: 6837548729828414027
+    second: Exterior shaded use_29
+  - first:
+      213: 7853203835768122947
+    second: Exterior shaded use_30
+  - first:
+      213: 1795135560248627286
+    second: Exterior shaded use_31
+  - first:
+      213: 4485892114275866455
+    second: Exterior shaded use_32
+  - first:
+      213: 8271141275349043699
+    second: Exterior shaded use_33
+  - first:
+      213: 1712545607751175935
+    second: Exterior shaded use_34
+  - first:
+      213: 4617073790913620697
+    second: Exterior shaded use_35
+  - first:
+      213: -4222883829584698029
+    second: Exterior shaded use_36
+  - first:
+      213: 5353080093884175023
+    second: Exterior shaded use_37
+  - first:
+      213: -2219319747019311816
+    second: Exterior shaded use_38
+  - first:
+      213: 4930274010046757406
+    second: Exterior shaded use_39
+  - first:
+      213: 8201227853975636250
+    second: Exterior shaded use_40
+  - first:
+      213: 7645575102985151239
+    second: Exterior shaded use_41
+  - first:
+      213: 2244426213894076073
+    second: Exterior shaded use_42
+  - first:
+      213: -7715953300644969910
+    second: Exterior shaded use_43
+  - first:
+      213: 1379018651417665711
+    second: Exterior shaded use_44
+  - first:
+      213: -1650483416560646386
+    second: Exterior shaded use_45
+  - first:
+      213: -2262480154106542170
+    second: Exterior shaded use_46
+  - first:
+      213: 265825553345202093
+    second: Exterior shaded use_47
+  - first:
+      213: 3078006860683661093
+    second: Exterior shaded use_48
+  - first:
+      213: 5552877352289210037
+    second: Exterior shaded use_49
+  - first:
+      213: -3132732870561373537
+    second: Exterior shaded use_50
+  - first:
+      213: 2738000883823150124
+    second: Exterior shaded use_51
+  - first:
+      213: -1107264393270328332
+    second: Exterior shaded use_52
+  - first:
+      213: 4384615095932678865
+    second: Exterior shaded use_53
+  - first:
+      213: 1296459398273093564
+    second: Exterior shaded use_54
+  - first:
+      213: -911301799902284360
+    second: Exterior shaded use_55
+  - first:
+      213: -4043064752880520095
+    second: Exterior shaded use_56
+  - first:
+      213: -7191789420798252164
+    second: Exterior shaded use_57
+  - first:
+      213: -3393393389196199307
+    second: Exterior shaded use_58
+  - first:
+      213: -990832321987186012
+    second: Exterior shaded use_59
+  - first:
+      213: 1984662394462101442
+    second: Exterior shaded use_60
+  - first:
+      213: 2810595674564823738
+    second: Exterior shaded use_61
+  - first:
+      213: 3914114772215407771
+    second: Exterior shaded use_62
+  - first:
+      213: 1328315618583143480
+    second: Exterior shaded use_63
+  - first:
+      213: -6665449412077238331
+    second: Exterior shaded use_64
+  - first:
+      213: -3658348964881498139
+    second: Exterior shaded use_65
+  - first:
+      213: 5283902304376532452
+    second: Exterior shaded use_66
+  - first:
+      213: 9189044631738889123
+    second: Exterior shaded use_67
+  - first:
+      213: 9167870439085256002
+    second: Exterior shaded use_68
+  - first:
+      213: 2345850915632746488
+    second: Exterior shaded use_69
+  - first:
+      213: 5117508266697637980
+    second: Exterior shaded use_70
+  - first:
+      213: 778798347712300213
+    second: Exterior shaded use_71
+  - first:
+      213: -6827856357222399576
+    second: Exterior shaded use_72
+  - first:
+      213: 6484999988371353962
+    second: Exterior shaded use_73
+  - first:
+      213: -2946295400217730878
+    second: Exterior shaded use_74
+  - first:
+      213: -6942402897099462932
+    second: Exterior shaded use_75
+  - first:
+      213: 3842618900698212156
+    second: Exterior shaded use_76
+  - first:
+      213: -6016726106090746097
+    second: Exterior shaded use_77
+  - first:
+      213: -6263945166732198363
+    second: Exterior shaded use_78
+  - first:
+      213: 6545319944993670807
+    second: Exterior shaded use_79
+  - first:
+      213: -8865920253684056892
+    second: Exterior shaded use_80
+  - first:
+      213: -5390835916623175438
+    second: Exterior shaded use_81
+  - first:
+      213: -7542404911862134458
+    second: Exterior shaded use_82
+  - first:
+      213: -4266644611293690823
+    second: Exterior shaded use_83
+  - first:
+      213: 8326444858180949396
+    second: Exterior shaded use_84
+  - first:
+      213: 4304753087480383579
+    second: Exterior shaded use_85
+  - first:
+      213: 4556618528461633121
+    second: Exterior shaded use_86
+  - first:
+      213: -4302121106300897969
+    second: Exterior shaded use_87
+  - first:
+      213: -2249106776246703841
+    second: Exterior shaded use_88
+  - first:
+      213: -833218558951285479
+    second: Exterior shaded use_89
+  - first:
+      213: -2110766023204802630
+    second: Exterior shaded use_90
+  - first:
+      213: 3570932908217030260
+    second: Exterior shaded use_91
+  - first:
+      213: -7533915363296001040
+    second: Exterior shaded use_92
+  - first:
+      213: 3648481844710470927
+    second: Exterior shaded use_93
+  - first:
+      213: 4369204542601940193
+    second: Exterior shaded use_94
+  - first:
+      213: 2519377437907018381
+    second: Exterior shaded use_95
+  - first:
+      213: 207404518591520792
+    second: Exterior shaded use_96
+  - first:
+      213: -2342085204496238546
+    second: Exterior shaded use_97
+  - first:
+      213: 7775580306946758447
+    second: Exterior shaded use_98
+  - first:
+      213: -6132429120547707016
+    second: Exterior shaded use_99
+  - first:
+      213: -8250951186044153452
+    second: Exterior shaded use_100
+  - first:
+      213: 3645251936696573948
+    second: Exterior shaded use_101
+  - first:
+      213: 8023721961581780538
+    second: Exterior shaded use_102
+  - first:
+      213: 8226483811856477816
+    second: Exterior shaded use_103
+  - first:
+      213: -4797876937089595063
+    second: Exterior shaded use_104
+  - first:
+      213: -3422269244325012048
+    second: Exterior shaded use_105
+  - first:
+      213: -2519182449851849279
+    second: Exterior shaded use_106
+  - first:
+      213: -7509637030646557827
+    second: Exterior shaded use_107
+  - first:
+      213: -4859709430719110670
+    second: Exterior shaded use_108
+  - first:
+      213: 8275970788844221535
+    second: Exterior shaded use_109
+  - first:
+      213: -3039721006366271109
+    second: Exterior shaded use_110
+  - first:
+      213: 1406439100281800737
+    second: Exterior shaded use_111
+  - first:
+      213: -2590311397527112992
+    second: Exterior shaded use_112
+  - first:
+      213: 5200756369525299450
+    second: Exterior shaded use_113
+  - first:
+      213: 4845297941512915124
+    second: Exterior shaded use_114
+  - first:
+      213: -4966019601968595302
+    second: Exterior shaded use_115
+  - first:
+      213: 4709446481419264404
+    second: Exterior shaded use_116
+  - first:
+      213: 795451455971540280
+    second: Exterior shaded use_117
+  - first:
+      213: 898670688754497176
+    second: Exterior shaded use_118
+  - first:
+      213: 2914528663440589835
+    second: Exterior shaded use_119
+  - first:
+      213: 4170827198442749549
+    second: Exterior shaded use_120
+  - first:
+      213: 2469428952700176832
+    second: Exterior shaded use_121
+  - first:
+      213: 1053185251883761337
+    second: Exterior shaded use_122
+  - first:
+      213: -7770472896631899714
+    second: Exterior shaded use_123
+  - first:
+      213: -5023539147643521702
+    second: Exterior shaded use_124
+  - first:
+      213: 1328884522588721410
+    second: Exterior shaded use_125
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: house_exterior
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 1975
+        width: 377
+        height: 363
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dad778dc60f995be0800000000000000
+      internalID: -1487983350302409299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_1
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 2057
+        width: 116
+        height: 236
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4789fa30a5027bdd0800000000000000
+      internalID: -2470470299608442764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_2
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 2154
+        width: 94
+        height: 184
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a49ba28fef68cd30800000000000000
+      internalID: 4451931306135884964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_3
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 2057
+        width: 70
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4272f3469b884ef70800000000000000
+      internalID: 9215641067339065124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_4
+      rect:
+        serializedVersion: 2
+        x: 741
+        y: 2017
+        width: 25
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e617ace0a3f2276d0800000000000000
+      internalID: -2994278875845201554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_5
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 1835
+        width: 73
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 571ea4624f8b8a220800000000000000
+      internalID: 2497449352130912629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_6
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 1972
+        width: 85
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66caa8c8828023060800000000000000
+      internalID: 6931611746726227046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_7
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 1858
+        width: 99
+        height: 99
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a82bd97abfe80d70800000000000000
+      internalID: 9009714638742038688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_8
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 1698
+        width: 264
+        height: 184
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e56e2ff55098bdbb0800000000000000
+      internalID: -4910180312539797922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_9
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 1841
+        width: 88
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbcfef36c6145cca0800000000000000
+      internalID: -5997315394984018753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_10
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 1701
+        width: 130
+        height: 130
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d294f00a05a7b6f70800000000000000
+      internalID: 9181566752026216749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_11
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 1607
+        width: 153
+        height: 184
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cba8e4fdbad3d08a0800000000000000
+      internalID: -6337341292245251396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_12
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 1698
+        width: 48
+        height: 90
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e5ecf3a716ce9970800000000000000
+      internalID: 8763659729747371495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_13
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 1564
+        width: 125
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 374a91054290d5b30800000000000000
+      internalID: 4277585272639169651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_14
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 1607
+        width: 93
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29bf0211fd66f9940800000000000000
+      internalID: 5305071994316848018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_15
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 1607
+        width: 216
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a55b3954f04f4fc50800000000000000
+      internalID: 6698246892235765082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_16
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 1655
+        width: 48
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09b1202c89da16440800000000000000
+      internalID: 4927410338921585552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_17
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 1533
+        width: 62
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac1d02bad26a1b0e0800000000000000
+      internalID: -2255839223261113910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_18
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 1576
+        width: 73
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f51ae59749135080800000000000000
+      internalID: -9199981818539272719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_19
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 1447
+        width: 90
+        height: 91
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd9e51ca14dbf41b0800000000000000
+      internalID: -5670105316078523937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_20
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 1470
+        width: 93
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47d0eb94844732290800000000000000
+      internalID: -7916355866163540620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_21
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 1490
+        width: 199
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97c03d6cefa04dcb0800000000000000
+      internalID: -4840231610142749575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_22
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 1428
+        width: 90
+        height: 90
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 265c15d6254bbabc0800000000000000
+      internalID: -3770721996878264990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_23
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 1428
+        width: 113
+        height: 135
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e911fddd325c3a2b0800000000000000
+      internalID: -5574395155917631074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_24
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 1470
+        width: 30
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba68e9015f752f0c0800000000000000
+      internalID: -4543472364005980501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_25
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 1205
+        width: 176
+        height: 210
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7ce16f2beec30250800000000000000
+      internalID: 5909794645547805818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_26
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 1202
+        width: 179
+        height: 225
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9699c50e79e693c00800000000000000
+      internalID: 880856800710924649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_27
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 1197
+        width: 148
+        height: 184
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba7e56a8d7c02e560800000000000000
+      internalID: 7341444075899709355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_28
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 1342
+        width: 78
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ac2c8b93351e7a60800000000000000
+      internalID: 7673594126483074217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_29
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 1211
+        width: 104
+        height: 107
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4298d7c75ad3ee50800000000000000
+      internalID: 6837548729828414027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_30
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 1080
+        width: 99
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34ea1b3d74f2cfc60800000000000000
+      internalID: 7853203835768122947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_31
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 1108
+        width: 88
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6509a40f74a99e810800000000000000
+      internalID: 1795135560248627286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_32
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 1123
+        width: 65
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75793245c17114e30800000000000000
+      internalID: 4485892114275866455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_33
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 1114
+        width: 77
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f94044ea2ff8c270800000000000000
+      internalID: 8271141275349043699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_34
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 1128
+        width: 56
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffe0aa3282f24c710800000000000000
+      internalID: 1712545607751175935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_35
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 1123
+        width: 53
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9da2c298624231040800000000000000
+      internalID: 4617073790913620697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_36
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 1126
+        width: 59
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 355ecd1e78d4565c0800000000000000
+      internalID: -4222883829584698029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_37
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 1014
+        width: 93
+        height: 91
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa25e2acbf5f94a40800000000000000
+      internalID: 5353080093884175023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_38
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 1023
+        width: 84
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83577e3d2746331e0800000000000000
+      internalID: -2219319747019311816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_39
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 1029
+        width: 65
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1a7d26271adb6440800000000000000
+      internalID: 4930274010046757406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_40
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 1037
+        width: 51
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a19c14ef74d90d170800000000000000
+      internalID: 8201227853975636250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_41
+      rect:
+        serializedVersion: 2
+        x: 775
+        y: 1046
+        width: 42
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70320055c0a8a1a60800000000000000
+      internalID: 7645575102985151239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_42
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 1046
+        width: 39
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a63bb300cdc52f10800000000000000
+      internalID: 2244426213894076073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_43
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 943
+        width: 105
+        height: 99
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a42cd8b9a5d6be490800000000000000
+      internalID: -7715953300644969910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_44
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 943
+        width: 48
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa063683822432310800000000000000
+      internalID: 1379018651417665711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_45
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 946
+        width: 48
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e07ca38c31e4819e0800000000000000
+      internalID: -1650483416560646386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_46
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 909
+        width: 73
+        height: 107
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a7cb17794e0a90e0800000000000000
+      internalID: -2262480154106542170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_47
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 787
+        width: 210
+        height: 221
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da7cc5faee660b300800000000000000
+      internalID: 265825553345202093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_48
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 801
+        width: 101
+        height: 119
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52fc34b8ee647ba20800000000000000
+      internalID: 3078006860683661093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_49
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 809
+        width: 110
+        height: 111
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5be82801888cf0d40800000000000000
+      internalID: 5552877352289210037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_50
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 792
+        width: 54
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f92eff95d0c4684d0800000000000000
+      internalID: -3132732870561373537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_51
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 650
+        width: 150
+        height: 130
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c240cfa1c455ff520800000000000000
+      internalID: 2738000883823150124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_52
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 658
+        width: 93
+        height: 119
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f30fae96e432a0f0800000000000000
+      internalID: -1107264393270328332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_53
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 664
+        width: 119
+        height: 122
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d2f1e5f23849dc30800000000000000
+      internalID: 4384615095932678865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_54
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 758
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbfc8cb24f2fdf110800000000000000
+      internalID: 1296459398273093564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_55
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 761
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b576ad57d76a53f0800000000000000
+      internalID: -911301799902284360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_56
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 570
+        width: 71
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16477a0470624e7c0800000000000000
+      internalID: -4043064752880520095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_57
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 570
+        width: 85
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7b68e120a1a13c90800000000000000
+      internalID: -7191789420798252164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_58
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 562
+        width: 85
+        height: 81
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57a3dc501be38e0d0800000000000000
+      internalID: -3393393389196199307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_59
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 621
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a27af7b04bdf32f0800000000000000
+      internalID: -990832321987186012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_60
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 624
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cf5dfcbeefea8b10800000000000000
+      internalID: 1984662394462101442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_61
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 621
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aba8fa5ffdd310720800000000000000
+      internalID: 2810595674564823738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_62
+      rect:
+        serializedVersion: 2
+        x: 761
+        y: 562
+        width: 164
+        height: 187
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b942200c5aab15630800000000000000
+      internalID: 3914114772215407771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_63
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 476
+        width: 125
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 834604374002f6210800000000000000
+      internalID: 1328315618583143480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_64
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 587
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c7ccc423119f73a0800000000000000
+      internalID: -6665449412077238331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_65
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 584
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eff1dbcffeea3dc0800000000000000
+      internalID: -3658348964881498139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_66
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 567
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ed2b388621345940800000000000000
+      internalID: 5283902304376532452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_67
+      rect:
+        serializedVersion: 2
+        x: 741
+        y: 576
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a3b10c286b068f70800000000000000
+      internalID: 9189044631738889123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_68
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 476
+        width: 85
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24d2b744791da3f70800000000000000
+      internalID: 9167870439085256002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_69
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 479
+        width: 104
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ff805a9af22e8020800000000000000
+      internalID: 2345850915632746488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_70
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 470
+        width: 65
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5043a3a7aa050740800000000000000
+      internalID: 5117508266697637980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_71
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 527
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b48d0398f8deca00800000000000000
+      internalID: 778798347712300213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_72
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 530
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a1cd5291d49e31a0800000000000000
+      internalID: -6827856357222399576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_73
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 516
+        width: 42
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a61794361295ff950800000000000000
+      internalID: 6484999988371353962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_74
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 288
+        width: 156
+        height: 182
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c0a7a291f7ac17d0800000000000000
+      internalID: -2946295400217730878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_75
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 297
+        width: 153
+        height: 173
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce66eb6f851a7af90800000000000000
+      internalID: -6942402897099462932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_76
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 433
+        width: 28
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c37a157f789b35530800000000000000
+      internalID: 3842618900698212156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_77
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 448
+        width: 107
+        height: 81
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0f44a70c7b408ca0800000000000000
+      internalID: -6016726106090746097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_78
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 425
+        width: 67
+        height: 87
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52ef6640f0ff119a0800000000000000
+      internalID: -6263945166732198363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_79
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 294
+        width: 110
+        height: 130
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79680a6bfc5a5da50800000000000000
+      internalID: 6545319944993670807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_80
+      rect:
+        serializedVersion: 2
+        x: 761
+        y: 288
+        width: 116
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cc7830c08ce5f480800000000000000
+      internalID: -8865920253684056892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_81
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 382
+        width: 33
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f02243bb47ef25b0800000000000000
+      internalID: -5390835916623175438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_82
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 342
+        width: 30
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 649cb4ca1bef35790800000000000000
+      internalID: -7542404911862134458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_83
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 297
+        width: 37
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9344109e455d9c4c0800000000000000
+      internalID: -4266644611293690823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_84
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 291
+        width: 39
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 495d0cdab797d8370800000000000000
+      internalID: 8326444858180949396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_85
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 171
+        width: 93
+        height: 99
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b58c801202e8dbb30800000000000000
+      internalID: 4304753087480383579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_86
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 177
+        width: 88
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1663bedd86c5c3f30800000000000000
+      internalID: 4556618528461633121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_87
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 174
+        width: 107
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f45793eb5abcb44c0800000000000000
+      internalID: -4302121106300897969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_88
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 205
+        width: 85
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1924e3ad4199c0e0800000000000000
+      internalID: -2249106776246703841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_89
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 174
+        width: 85
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91d127d9220df64f0800000000000000
+      internalID: -833218558951285479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_90
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 174
+        width: 85
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abfe9e63c7d05b2e0800000000000000
+      internalID: -2110766023204802630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_91
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 160
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47657077f808e8130800000000000000
+      internalID: 3570932908217030260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_92
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 171
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f342eab4e7227790800000000000000
+      internalID: -7533915363296001040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_93
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 166
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f05fd6348e202a230800000000000000
+      internalID: 3648481844710470927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_94
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 163
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eccfc8e16882ac30800000000000000
+      internalID: 4369204542601940193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_95
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 160
+        width: 17
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d82e4997e60a6f220800000000000000
+      internalID: 2519377437907018381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_96
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 160
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 810657f8f49d0e200800000000000000
+      internalID: 207404518591520792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_97
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 83
+        width: 62
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e28bd485aed3f7fd0800000000000000
+      internalID: -2342085204496238546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_98
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 74
+        width: 73
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f279516a71968eb60800000000000000
+      internalID: 7775580306946758447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_99
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 72
+        width: 73
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8772e73b43c35eaa0800000000000000
+      internalID: -6132429120547707016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_100
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 83
+        width: 61
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49110c89c9bbe7d80800000000000000
+      internalID: -8250951186044153452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_101
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 63
+        width: 47
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cff9a93b259869230800000000000000
+      internalID: 3645251936696573948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_102
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 80
+        width: 28
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3e1590dc9cf95f60800000000000000
+      internalID: 8023721961581780538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_103
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 109
+        width: 47
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87ee43ce0775a2270800000000000000
+      internalID: 8226483811856477816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_104
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 109
+        width: 33
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9494cb098548a6db0800000000000000
+      internalID: -4797876937089595063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_105
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 103
+        width: 47
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bd53461148a180d0800000000000000
+      internalID: -3422269244325012048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_106
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 106
+        width: 25
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c5ae28b8e01a0dd0800000000000000
+      internalID: -2519182449851849279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_107
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 109
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d73513c88e868c790800000000000000
+      internalID: -7509637030646557827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_108
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 117
+        width: 19
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f12f564508de8cb0800000000000000
+      internalID: -4859709430719110670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_109
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 94
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f54b190a5972ad270800000000000000
+      internalID: 8275970788844221535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_110
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 63
+        width: 42
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b79de3f89ddb0d5d0800000000000000
+      internalID: -3039721006366271109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_111
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 89
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 128448af8eca48310800000000000000
+      internalID: 1406439100281800737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_112
+      rect:
+        serializedVersion: 2
+        x: 761
+        y: 92
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e230cc028d5d0cd0800000000000000
+      internalID: -2590311397527112992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_113
+      rect:
+        serializedVersion: 2
+        x: 769
+        y: 57
+        width: 56
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af8d7e00d5ccc2840800000000000000
+      internalID: 5200756369525299450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_114
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 92
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b80fca6ec4fd3340800000000000000
+      internalID: 4845297941512915124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_115
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 80
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9ef80dab77251bb0800000000000000
+      internalID: -4966019601968595302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_116
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 80
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49165b58f905b5140800000000000000
+      internalID: 4709446481419264404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_117
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 80
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83d304d72e20a0b00800000000000000
+      internalID: 795451455971540280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_118
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 66
+        width: 30
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8967445ea38b87c00800000000000000
+      internalID: 898670688754497176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_119
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 72
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b040218a06c727820800000000000000
+      internalID: 2914528663440589835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_120
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 63
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6eb7be2d31c1e930800000000000000
+      internalID: 4170827198442749549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_121
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 69
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c942c38c8c254220800000000000000
+      internalID: 2469428952700176832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_122
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 69
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9be3635186aad9e00800000000000000
+      internalID: 1053185251883761337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_123
+      rect:
+        serializedVersion: 2
+        x: 821
+        y: 69
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb9747bf11cb92490800000000000000
+      internalID: -7770472896631899714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_124
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 57
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a557075d2cdc84ab0800000000000000
+      internalID: -5023539147643521702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exterior shaded use_125
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 60
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2015a6cbe65217210800000000000000
+      internalID: 1328884522588721410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: c3fbed6a262c94e4c9e594baa0ca90c8
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Exterior shaded use_1: -2470470299608442764
+      Exterior shaded use_10: 9181566752026216749
+      Exterior shaded use_100: -8250951186044153452
+      Exterior shaded use_101: 3645251936696573948
+      Exterior shaded use_102: 8023721961581780538
+      Exterior shaded use_103: 8226483811856477816
+      Exterior shaded use_104: -4797876937089595063
+      Exterior shaded use_105: -3422269244325012048
+      Exterior shaded use_106: -2519182449851849279
+      Exterior shaded use_107: -7509637030646557827
+      Exterior shaded use_108: -4859709430719110670
+      Exterior shaded use_109: 8275970788844221535
+      Exterior shaded use_11: -6337341292245251396
+      Exterior shaded use_110: -3039721006366271109
+      Exterior shaded use_111: 1406439100281800737
+      Exterior shaded use_112: -2590311397527112992
+      Exterior shaded use_113: 5200756369525299450
+      Exterior shaded use_114: 4845297941512915124
+      Exterior shaded use_115: -4966019601968595302
+      Exterior shaded use_116: 4709446481419264404
+      Exterior shaded use_117: 795451455971540280
+      Exterior shaded use_118: 898670688754497176
+      Exterior shaded use_119: 2914528663440589835
+      Exterior shaded use_12: 8763659729747371495
+      Exterior shaded use_120: 4170827198442749549
+      Exterior shaded use_121: 2469428952700176832
+      Exterior shaded use_122: 1053185251883761337
+      Exterior shaded use_123: -7770472896631899714
+      Exterior shaded use_124: -5023539147643521702
+      Exterior shaded use_125: 1328884522588721410
+      Exterior shaded use_13: 4277585272639169651
+      Exterior shaded use_14: 5305071994316848018
+      Exterior shaded use_15: 6698246892235765082
+      Exterior shaded use_16: 4927410338921585552
+      Exterior shaded use_17: -2255839223261113910
+      Exterior shaded use_18: -9199981818539272719
+      Exterior shaded use_19: -5670105316078523937
+      Exterior shaded use_2: 4451931306135884964
+      Exterior shaded use_20: -7916355866163540620
+      Exterior shaded use_21: -4840231610142749575
+      Exterior shaded use_22: -3770721996878264990
+      Exterior shaded use_23: -5574395155917631074
+      Exterior shaded use_24: -4543472364005980501
+      Exterior shaded use_25: 5909794645547805818
+      Exterior shaded use_26: 880856800710924649
+      Exterior shaded use_27: 7341444075899709355
+      Exterior shaded use_28: 7673594126483074217
+      Exterior shaded use_29: 6837548729828414027
+      Exterior shaded use_3: 9215641067339065124
+      Exterior shaded use_30: 7853203835768122947
+      Exterior shaded use_31: 1795135560248627286
+      Exterior shaded use_32: 4485892114275866455
+      Exterior shaded use_33: 8271141275349043699
+      Exterior shaded use_34: 1712545607751175935
+      Exterior shaded use_35: 4617073790913620697
+      Exterior shaded use_36: -4222883829584698029
+      Exterior shaded use_37: 5353080093884175023
+      Exterior shaded use_38: -2219319747019311816
+      Exterior shaded use_39: 4930274010046757406
+      Exterior shaded use_4: -2994278875845201554
+      Exterior shaded use_40: 8201227853975636250
+      Exterior shaded use_41: 7645575102985151239
+      Exterior shaded use_42: 2244426213894076073
+      Exterior shaded use_43: -7715953300644969910
+      Exterior shaded use_44: 1379018651417665711
+      Exterior shaded use_45: -1650483416560646386
+      Exterior shaded use_46: -2262480154106542170
+      Exterior shaded use_47: 265825553345202093
+      Exterior shaded use_48: 3078006860683661093
+      Exterior shaded use_49: 5552877352289210037
+      Exterior shaded use_5: 2497449352130912629
+      Exterior shaded use_50: -3132732870561373537
+      Exterior shaded use_51: 2738000883823150124
+      Exterior shaded use_52: -1107264393270328332
+      Exterior shaded use_53: 4384615095932678865
+      Exterior shaded use_54: 1296459398273093564
+      Exterior shaded use_55: -911301799902284360
+      Exterior shaded use_56: -4043064752880520095
+      Exterior shaded use_57: -7191789420798252164
+      Exterior shaded use_58: -3393393389196199307
+      Exterior shaded use_59: -990832321987186012
+      Exterior shaded use_6: 6931611746726227046
+      Exterior shaded use_60: 1984662394462101442
+      Exterior shaded use_61: 2810595674564823738
+      Exterior shaded use_62: 3914114772215407771
+      Exterior shaded use_63: 1328315618583143480
+      Exterior shaded use_64: -6665449412077238331
+      Exterior shaded use_65: -3658348964881498139
+      Exterior shaded use_66: 5283902304376532452
+      Exterior shaded use_67: 9189044631738889123
+      Exterior shaded use_68: 9167870439085256002
+      Exterior shaded use_69: 2345850915632746488
+      Exterior shaded use_7: 9009714638742038688
+      Exterior shaded use_70: 5117508266697637980
+      Exterior shaded use_71: 778798347712300213
+      Exterior shaded use_72: -6827856357222399576
+      Exterior shaded use_73: 6484999988371353962
+      Exterior shaded use_74: -2946295400217730878
+      Exterior shaded use_75: -6942402897099462932
+      Exterior shaded use_76: 3842618900698212156
+      Exterior shaded use_77: -6016726106090746097
+      Exterior shaded use_78: -6263945166732198363
+      Exterior shaded use_79: 6545319944993670807
+      Exterior shaded use_8: -4910180312539797922
+      Exterior shaded use_80: -8865920253684056892
+      Exterior shaded use_81: -5390835916623175438
+      Exterior shaded use_82: -7542404911862134458
+      Exterior shaded use_83: -4266644611293690823
+      Exterior shaded use_84: 8326444858180949396
+      Exterior shaded use_85: 4304753087480383579
+      Exterior shaded use_86: 4556618528461633121
+      Exterior shaded use_87: -4302121106300897969
+      Exterior shaded use_88: -2249106776246703841
+      Exterior shaded use_89: -833218558951285479
+      Exterior shaded use_9: -5997315394984018753
+      Exterior shaded use_90: -2110766023204802630
+      Exterior shaded use_91: 3570932908217030260
+      Exterior shaded use_92: -7533915363296001040
+      Exterior shaded use_93: 3648481844710470927
+      Exterior shaded use_94: 4369204542601940193
+      Exterior shaded use_95: 2519377437907018381
+      Exterior shaded use_96: 207404518591520792
+      Exterior shaded use_97: -2342085204496238546
+      Exterior shaded use_98: 7775580306946758447
+      Exterior shaded use_99: -6132429120547707016
+      house_exterior: -1487983350302409299
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

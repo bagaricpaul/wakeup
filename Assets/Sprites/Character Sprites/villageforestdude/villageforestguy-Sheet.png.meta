@@ -1,0 +1,490 @@
+fileFormatVersion: 2
+guid: 44bbc0ba47010f749bb31188688c187c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3669101692433567228
+    second: villageforestguy-Sheet_0
+  - first:
+      213: -6893856836240634955
+    second: villageforestguy-Sheet_1
+  - first:
+      213: -340182700389316986
+    second: villageforestguy-Sheet_2
+  - first:
+      213: -1765586751764582440
+    second: villageforestguy-Sheet_3
+  - first:
+      213: 8381169318750996591
+    second: villageforestguy-Sheet_4
+  - first:
+      213: 3456366431932742535
+    second: villageforestguy-Sheet_5
+  - first:
+      213: 3886431371867475922
+    second: villageforestguy-Sheet_6
+  - first:
+      213: -9072445641909171515
+    second: villageforestguy-Sheet_7
+  - first:
+      213: 8601770630771018619
+    second: villageforestguy-Sheet_8
+  - first:
+      213: -4283507016675201276
+    second: villageforestguy-Sheet_9
+  - first:
+      213: -5625961102963362602
+    second: villageforestguy-Sheet_10
+  - first:
+      213: 5045084303844157947
+    second: villageforestguy-Sheet_11
+  - first:
+      213: 5019144329103510042
+    second: villageforestguy-Sheet_12
+  - first:
+      213: -4508333914617970104
+    second: villageforestguy-Sheet_13
+  - first:
+      213: -2049606472269224409
+    second: villageforestguy-Sheet_14
+  - first:
+      213: -6100996097085168632
+    second: villageforestguy-Sheet_15
+  - first:
+      213: 3216147973482297229
+    second: villageforestguy-Sheet_16
+  - first:
+      213: -7316375249158183939
+    second: villageforestguy-Sheet_17
+  - first:
+      213: -3644588002764836113
+    second: villageforestguy-Sheet_18
+  - first:
+      213: -4149378062038368641
+    second: villageforestguy-Sheet_19
+  - first:
+      213: -7291549203247390114
+    second: villageforestguy-Sheet_20
+  - first:
+      213: 3971907133292673311
+    second: villageforestguy-Sheet_21
+  - first:
+      213: 4388750155141240432
+    second: villageforestguy-Sheet_22
+  - first:
+      213: 2140724538161065257
+    second: villageforestguy-Sheet_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: villageforestguy-Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 1719
+        width: 212
+        height: 639
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfd894eac844be230800000000000000
+      internalID: 3669101692433567228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villageforestguy-Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 1079
+        y: 1709
+        width: 212
+        height: 649
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78b7fec05fa77ff20800000000000000
+      internalID: 3456366431932742535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villageforestguy-Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 1879
+        y: 1709
+        width: 212
+        height: 627
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2df4814ddb06fe530800000000000000
+      internalID: 3886431371867475922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villageforestguy-Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 2699
+        y: 1719
+        width: 232
+        height: 610
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ca86fda1c2381280800000000000000
+      internalID: -9072445641909171515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villageforestguy-Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 919
+        width: 212
+        height: 621
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1a81acbc2597a540800000000000000
+      internalID: 5019144329103510042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villageforestguy-Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 919
+        width: 222
+        height: 592
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 842895ad03e2f61c0800000000000000
+      internalID: -4508333914617970104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villageforestguy-Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 1869
+        y: 919
+        width: 232
+        height: 610
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7262d03d5c55e83e0800000000000000
+      internalID: -2049606472269224409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villageforestguy-Sheet_15
+      rect:
+        serializedVersion: 2
+        x: 2685
+        y: 919
+        width: 212
+        height: 632
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 804a139cf58e45ba0800000000000000
+      internalID: -6100996097085168632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villageforestguy-Sheet_19
+      rect:
+        serializedVersion: 2
+        x: 1879
+        y: 119
+        width: 212
+        height: 606
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7e776d03a27a66c0800000000000000
+      internalID: -4149378062038368641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villageforestguy-Sheet_21
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 119
+        width: 238
+        height: 592
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f19ffb06e7c0f1730800000000000000
+      internalID: 3971907133292673311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villageforestguy-Sheet_22
+      rect:
+        serializedVersion: 2
+        x: 1083
+        y: 119
+        width: 212
+        height: 606
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07652257309f7ec30800000000000000
+      internalID: 4388750155141240432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villageforestguy-Sheet_23
+      rect:
+        serializedVersion: 2
+        x: 2679
+        y: 119
+        width: 212
+        height: 595
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92d6d0b10a165bd10800000000000000
+      internalID: 2140724538161065257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 412873d90fcccc447836f53778a70f93
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      villageforestguy-Sheet_0: 3669101692433567228
+      villageforestguy-Sheet_1: -6893856836240634955
+      villageforestguy-Sheet_10: -5625961102963362602
+      villageforestguy-Sheet_11: 5045084303844157947
+      villageforestguy-Sheet_12: 5019144329103510042
+      villageforestguy-Sheet_13: -4508333914617970104
+      villageforestguy-Sheet_14: -2049606472269224409
+      villageforestguy-Sheet_15: -6100996097085168632
+      villageforestguy-Sheet_16: 3216147973482297229
+      villageforestguy-Sheet_17: -7316375249158183939
+      villageforestguy-Sheet_18: -3644588002764836113
+      villageforestguy-Sheet_19: -4149378062038368641
+      villageforestguy-Sheet_2: -340182700389316986
+      villageforestguy-Sheet_20: -7291549203247390114
+      villageforestguy-Sheet_21: 3971907133292673311
+      villageforestguy-Sheet_22: 4388750155141240432
+      villageforestguy-Sheet_23: 2140724538161065257
+      villageforestguy-Sheet_3: -1765586751764582440
+      villageforestguy-Sheet_4: 8381169318750996591
+      villageforestguy-Sheet_5: 3456366431932742535
+      villageforestguy-Sheet_6: 3886431371867475922
+      villageforestguy-Sheet_7: -9072445641909171515
+      villageforestguy-Sheet_8: 8601770630771018619
+      villageforestguy-Sheet_9: -4283507016675201276
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
